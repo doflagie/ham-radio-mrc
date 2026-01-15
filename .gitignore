@@ -1,0 +1,94 @@
+# Ham Radio MRC Repository - .gitignore
+
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE Files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Backup Files
+*.bak
+*.backup
+*~
+*.tmp
+
+# Personal Notes (operators' personal maintenance logs)
+/personal-logs/
+/my-logs/
+**/personal-notes.md
+**/my-equipment.md
+
+# Google Sheets Exports (personal tracking sheets)
+/exports/
+*.xlsx
+*.ods
+**/my-mrc-tracking.csv
+
+# Photos and Media (large files - store in releases or external hosting)
+# Remove these lines if you want to commit photos to repo
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.pdf
+# *.mp4
+# *.mov
+
+# Documentation Build Outputs
+/build/
+/dist/
+/_site/
+
+# Python (if scripts added later)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+
+# Node.js (if web interface added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Test Files
+/test/
+/tests/tmp/
+
+# Local Configuration
+config.local.*
+.env
+.env.local
+
+# Archive Folders
+/archive/
+/old/
+
+# Draft Work
+/drafts/
+*-draft.md
+*-WIP.md
+
+# Generated Files
+*.log
+*.aux
+*.out
+*.toc
